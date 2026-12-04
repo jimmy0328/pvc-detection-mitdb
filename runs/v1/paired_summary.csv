@@ -1,0 +1,3 @@
+comparison,newly_caught_V,newly_missed_V,new_false_alarm_N,removed_false_alarm_N,net_V_caught,net_false_alarm_change,both_correct,both_wrong
+A->B,214,4,126,353,210,-227,14081,698
+B->C,101,7,25,595,94,-570,14616,132

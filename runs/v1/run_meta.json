@@ -1,0 +1,48 @@
+{
+  "data_dir": "/Users/jimmy/workspace/jimmy/交大/資料分析與機器學習/final_project2/data/mitdb",
+  "synthetic": false,
+  "dataset": "MIT-BIH Arrhythmia Database",
+  "dataset_version": "1.0.0",
+  "dataset_url": "https://physionet.org/content/mitdb/1.0.0/",
+  "seed": 42,
+  "split": {
+    "method": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "test_fold": 0,
+    "val_fold": 1
+  },
+  "window": {
+    "pre": 90,
+    "post": 126,
+    "fs": 360
+  },
+  "beat_symbols": [
+    "N",
+    "L",
+    "R",
+    "A",
+    "a",
+    "J",
+    "S",
+    "V",
+    "F",
+    "e",
+    "j",
+    "E",
+    "/",
+    "f",
+    "Q"
+  ],
+  "n_samples": 81685,
+  "versions": {
+    "python": "3.12.9",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "wfdb": "5.10.0",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "torch": "2.15.0"
+  }
+}

@@ -1,0 +1,78 @@
+訓練 48693 拍、驗證 17516 拍；裝置 cpu；seed 42
+
+== 模型 A：RR(3) → LogisticRegression ==
+  A C=0.1   val AP=0.8514 (iter=17)
+  A C=1.0   val AP=0.8315 (iter=18)
+  A C=10.0  val AP=0.8264 (iter=19)
+  ⇒ 選定 {'C': 0.1, 'penalty': 'l2', 'max_iter': 2000, 'solver': 'lbfgs', 'class_weight': None} epoch=None val AP=0.8514 閾值=0.21 (val F1=0.8066)
+
+== 模型 B：RR(3)+波形(216) → LogisticRegression ==
+  B C=0.1   val AP=0.9231 (iter=110)
+  B C=1.0   val AP=0.9059 (iter=168)
+  B C=10.0  val AP=0.8944 (iter=277)
+  ⇒ 選定 {'C': 0.1, 'penalty': 'l2', 'max_iter': 2000, 'solver': 'lbfgs', 'class_weight': None} epoch=None val AP=0.9231 閾值=0.15 (val F1=0.8614)
+
+== 模型 C：波形 1D-CNN + RR(3) → Linear ==
+  C lr=0.001   epoch  1 loss=0.2275 val AP=0.6741
+  C lr=0.001   epoch  2 loss=0.1059 val AP=0.8986
+  C lr=0.001   epoch  3 loss=0.0774 val AP=0.9690
+  C lr=0.001   epoch  4 loss=0.0599 val AP=0.9882
+  C lr=0.001   epoch  5 loss=0.0488 val AP=0.9965
+  C lr=0.001   epoch  6 loss=0.0430 val AP=0.9977
+  C lr=0.001   epoch  7 loss=0.0387 val AP=0.9989
+  C lr=0.001   epoch  8 loss=0.0351 val AP=0.9981
+  C lr=0.001   epoch  9 loss=0.0334 val AP=0.9986
+  C lr=0.001   epoch 10 loss=0.0306 val AP=0.9973
+  C lr=0.001   epoch 11 loss=0.0291 val AP=0.9960
+  C lr=0.001   epoch 12 loss=0.0275 val AP=0.9989
+  C lr=0.001   epoch 13 loss=0.0262 val AP=0.9927
+  C lr=0.001   epoch 14 loss=0.0249 val AP=0.9968
+  C lr=0.001   epoch 15 loss=0.0240 val AP=0.9951
+  C lr=0.001   epoch 16 loss=0.0231 val AP=0.9981
+  C lr=0.001   epoch 17 loss=0.0224 val AP=0.9916
+  C lr=0.001   epoch 18 loss=0.0219 val AP=0.9923
+  C lr=0.001   epoch 19 loss=0.0217 val AP=0.9960
+  C lr=0.001   epoch 20 loss=0.0207 val AP=0.9846
+  C lr=0.001   epoch 21 loss=0.0201 val AP=0.9893
+  C lr=0.001   epoch 22 loss=0.0198 val AP=0.9710
+  C lr=0.001   epoch 23 loss=0.0195 val AP=0.9912
+  C lr=0.001   epoch 24 loss=0.0189 val AP=0.9883
+  C lr=0.001   epoch 25 loss=0.0184 val AP=0.9905
+  C lr=0.001   epoch 26 loss=0.0187 val AP=0.9863
+  C lr=0.001   epoch 27 loss=0.0179 val AP=0.9867
+  C lr=0.001   epoch 28 loss=0.0175 val AP=0.9802
+  C lr=0.001   epoch 29 loss=0.0175 val AP=0.9962
+  C lr=0.001   epoch 30 loss=0.0174 val AP=0.9828
+  C lr=0.0003  epoch  1 loss=0.3613 val AP=0.1124
+  C lr=0.0003  epoch  2 loss=0.1699 val AP=0.4859
+  C lr=0.0003  epoch  3 loss=0.1337 val AP=0.6863
+  C lr=0.0003  epoch  4 loss=0.1169 val AP=0.7920
+  C lr=0.0003  epoch  5 loss=0.1051 val AP=0.8595
+  C lr=0.0003  epoch  6 loss=0.0948 val AP=0.9031
+  C lr=0.0003  epoch  7 loss=0.0864 val AP=0.9373
+  C lr=0.0003  epoch  8 loss=0.0785 val AP=0.9596
+  C lr=0.0003  epoch  9 loss=0.0719 val AP=0.9705
+  C lr=0.0003  epoch 10 loss=0.0664 val AP=0.9783
+  C lr=0.0003  epoch 11 loss=0.0617 val AP=0.9832
+  C lr=0.0003  epoch 12 loss=0.0576 val AP=0.9877
+  C lr=0.0003  epoch 13 loss=0.0542 val AP=0.9906
+  C lr=0.0003  epoch 14 loss=0.0509 val AP=0.9929
+  C lr=0.0003  epoch 15 loss=0.0481 val AP=0.9933
+  C lr=0.0003  epoch 16 loss=0.0454 val AP=0.9949
+  C lr=0.0003  epoch 17 loss=0.0430 val AP=0.9957
+  C lr=0.0003  epoch 18 loss=0.0411 val AP=0.9962
+  C lr=0.0003  epoch 19 loss=0.0394 val AP=0.9963
+  C lr=0.0003  epoch 20 loss=0.0378 val AP=0.9966
+  C lr=0.0003  epoch 21 loss=0.0362 val AP=0.9967
+  C lr=0.0003  epoch 22 loss=0.0350 val AP=0.9955
+  C lr=0.0003  epoch 23 loss=0.0341 val AP=0.9984
+  C lr=0.0003  epoch 24 loss=0.0330 val AP=0.9974
+  C lr=0.0003  epoch 25 loss=0.0319 val AP=0.9982
+  C lr=0.0003  epoch 26 loss=0.0311 val AP=0.9973
+  C lr=0.0003  epoch 27 loss=0.0300 val AP=0.9967
+  C lr=0.0003  epoch 28 loss=0.0291 val AP=0.9972
+  C lr=0.0003  epoch 29 loss=0.0288 val AP=0.9975
+  C lr=0.0003  epoch 30 loss=0.0282 val AP=0.9938
+  ⇒ 選定 {'lr': 0.001, 'optimizer': 'Adam', 'batch_size': 128, 'max_epochs': 30, 'loss': 'BCEWithLogitsLoss(unweighted)'} epoch=7 val AP=0.9989 閾值=0.12 (val F1=0.9954)
+
+已寫入 runs/v1/config.json、runs/v1/validation.csv、runs/v1/models

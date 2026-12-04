@@ -1,0 +1,94 @@
+{
+  "models": {
+    "A": {
+      "description": "RR(3) → LogisticRegression",
+      "path": "models/A.joblib",
+      "params": {
+        "C": 0.1,
+        "penalty": "l2",
+        "max_iter": 2000,
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "candidate_index": 0,
+      "selected_epoch": null,
+      "val_ap": 0.8514496233530783,
+      "threshold": 0.21,
+      "val_f1_at_threshold": 0.8065870196964805,
+      "decision": "score_V >= threshold",
+      "trained_at": "2026-11-30T20:58:48"
+    },
+    "B": {
+      "description": "RR(3)+波形(216) → LogisticRegression",
+      "path": "models/B.joblib",
+      "params": {
+        "C": 0.1,
+        "penalty": "l2",
+        "max_iter": 2000,
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "candidate_index": 0,
+      "selected_epoch": null,
+      "val_ap": 0.9230648480146594,
+      "threshold": 0.15,
+      "val_f1_at_threshold": 0.8613938919342208,
+      "decision": "score_V >= threshold",
+      "trained_at": "2026-11-30T20:58:50"
+    },
+    "C": {
+      "description": "波形 1D-CNN + RR(3) → Linear",
+      "path": "models/C.pt",
+      "params": {
+        "lr": 0.001,
+        "optimizer": "Adam",
+        "batch_size": 128,
+        "max_epochs": 30,
+        "loss": "BCEWithLogitsLoss(unweighted)"
+      },
+      "candidate_index": 0,
+      "selected_epoch": 7,
+      "val_ap": 0.998911625269589,
+      "threshold": 0.12,
+      "val_f1_at_threshold": 0.995436394751854,
+      "decision": "score_V >= threshold",
+      "trained_at": "2026-11-30T22:27:02"
+    }
+  },
+  "seed": 42,
+  "device": "cpu",
+  "selection_metric": "validation PVC AP",
+  "threshold_rule": "val F1 max over 0.05..0.95 step 0.01; tie → closest 0.5 → smaller",
+  "scaler": {
+    "fit_on": "train",
+    "n_train": 48693,
+    "rr_cols": [
+      "rr",
+      "rr_hist",
+      "rr_ratio"
+    ],
+    "rr_mean": [
+      0.7778280359714141,
+      0.7789257753224892,
+      1.0042728151046032
+    ],
+    "rr_std": [
+      0.19893570593138007,
+      0.1620931222228701,
+      0.1889009571787815
+    ],
+    "wave_mean": -0.411992329017556,
+    "wave_std": 0.5132959437421992
+  },
+  "versions": {
+    "python": "3.12.9",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "wfdb": "5.10.0",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "torch": "2.15.0"
+  },
+  "synthetic": false,
+  "frozen": true
+}

@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# 原始資料（python -m ecg.download 可重新下載，約 90 MB）
+data/mitdb/
+data/synthetic/
+
+# 可由 ecg.prepare 重新產生的大型中間檔（約 31 MB）
+runs/*/features.npz
+runs/*/features.csv
+
+# 流程測試的 run
+runs/smoke/
+
+# 投影片
+*.pptx
